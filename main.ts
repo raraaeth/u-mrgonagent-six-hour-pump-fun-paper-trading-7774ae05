@@ -20,7 +20,7 @@ import { LAMPORTS_PER_SOL, runBot, type OrderInput } from './vendor/makefun-bot.
 const WINDOW_SLOTS = 60; // trailing window the dip is measured over
 const DIP_LO_BPS = 800; // buy only after a fall of at least 8%
 const DIP_HI_BPS = 2500; // ... and at most 25% (deeper usually means dead)
-const BOUNCE_BPS = 100; // price must be >= 1% above the window low
+const BOUNCE_BPS = 200; // price must be >= 2% above the window low
 const FLOW_SLOTS = 15; // recent-flow window for the flip check
 const MIN_AGE_SLOTS = 150; // coin must be seen at least this long
 const MIN_LIFETIME_TRADES = 60; // ... and this traded
